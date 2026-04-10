@@ -1,0 +1,64 @@
+/* Kevin Cardozo */
+#navPrincipal {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 999;
+  background: rgba(14, 31, 61, 0.97);
+  border-bottom: 1px solid rgba(201, 151, 42, 0.18);
+  backdrop-filter: blur(10px);
+}
+
+.marca {
+  font-family: 'Lora', serif;
+  color: var(--dorado);
+  font-size: 1.3rem;
+}
+
+.marca small {
+  color: var(--gris);
+  font-size: 0.65rem;
+  font-family: 'Space Grotesk', sans-serif;
+  letter-spacing: 0.1em;
+  display: block;
+}
+
+.nav-link {
+  color: rgba(238, 233, 223, 0.7) !important;
+  font-size: 0.82rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.5rem 0.9rem !important;
+  transition: color 0.25s;
+  cursor: pointer;
+  position: relative;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0.9rem;
+  right: 0.9rem;
+  height: 2px;
+  background: var(--dorado);
+  transform: scaleX(0);
+  transition: transform 0.25s;
+}
+
+.nav-link:hover,
+.nav-link.activo {
+  color: var(--dorado) !important;
+}
+
+.nav-link.activo::after {
+  transform: scaleX(1);
+}
+
+.navbar-toggler {
+  border-color: var(--dorado);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28201,151,42,1%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}

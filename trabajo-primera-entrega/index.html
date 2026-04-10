@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<!-- Kevin Cardozo -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SemTech - Semillero de Investigacion</title>
+
+  <!-- bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <!-- iconos font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <!-- aos para animaciones al hacer scroll -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles_base.css" />
+  <link rel="stylesheet" href="css/styles_navbar.css" />
+  <link rel="stylesheet" href="css/styles_inicio.css" />
+  <link rel="stylesheet" href="css/styles_sobre.css" />
+  <link rel="stylesheet" href="css/styles_eventos.css" />
+  <link rel="stylesheet" href="css/styles_equipos.css" />
+  <link rel="stylesheet" href="css/styles_resultados.css" />
+  <link rel="stylesheet" href="css/styles_productos.css" />
+  <link rel="stylesheet" href="css/styles_galeria.css" />
+  <link rel="stylesheet" href="css/styles_contacto.css" />
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg" id="navPrincipal">
+  <div class="container">
+    <a class="navbar-brand" href="#" onclick="mostrarPagina('inicio')">
+      <span class="marca">SemTech<small>semillero · sistemas</small></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="menuNav">
+      <ul class="navbar-nav gap-1">
+        <li class="nav-item"><a class="nav-link" id="nav-sobre"      onclick="mostrarPagina('sobre')">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" id="nav-eventos"    onclick="mostrarPagina('eventos')">Eventos</a></li>
+        <li class="nav-item"><a class="nav-link" id="nav-equipos"    onclick="mostrarPagina('equipos')">Equipos</a></li>
+        <li class="nav-item"><a class="nav-link" id="nav-resultados" onclick="mostrarPagina('resultados')">Resultados</a></li>
+        <li class="nav-item"><a class="nav-link" id="nav-productos"  onclick="mostrarPagina('productos')">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" id="nav-galeria"    onclick="mostrarPagina('galeria')">Galería</a></li>
+        <li class="nav-item"><a class="nav-link" id="nav-contacto"   onclick="mostrarPagina('contacto')">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- in -->
+<div id="pagina-inicio" class="pagina activa">
+  <div class="circulo-deco c1"></div>
+  <div class="circulo-deco c2"></div>
+  <section>
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7 animate__animated animate__fadeInUp">
+          <div class="etiqueta-top"><i class="fas fa-flask me-1"></i> Ing. Sistemas · Universidad Pública</div>
+          <h1 class="titulo-hero"><span>SemTech</span><br>Research</h1>
+          <p class="lema">"Aprendemos investigando, crecemos compartiendo."</p>
+          <p class="parrafo-hero">Somos un grupo de estudiantes de Ingeniería de Sistemas que nos juntamos para investigar, aprender más allá del aula y generar proyectos que aporten algo real a nuestra región.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <button class="btn-principal" onclick="mostrarPagina('sobre')">Ver más <i class="fas fa-arrow-right ms-1"></i></button>
+            <button class="btn-borde" onclick="mostrarPagina('contacto')">Contáctanos</button>
+          </div>
+          <div class="estadisticas">
+            <div class="stat"><div class="num">10</div><div class="etq">Integrantes</div></div>
+            <div class="stat"><div class="num">6</div><div class="etq">Proyectos</div></div>
+            <div class="stat"><div class="num">11</div><div class="etq">Publicaciones</div></div>
+            <div class="stat"><div class="num">3</div><div class="etq">Años activo</div></div>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-flex justify-content-center animate__animated animate__fadeInRight">
+          <img src="image/banner.jpg" alt="Semillero SemTech" class="img-fluid rounded-4" style="max-height:420px;object-fit:cover;width:100%;">
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- seccion sobre el semillero -->
+<div id="pagina-sobre" class="pagina">
+  <section>
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="tag-seccion">Quiénes somos</span>
+        <h2 class="titulo-seccion">Sobre el Semillero</h2>
+        <div class="linea centro"></div>
+        <p class="bajada mx-auto">Un poco de historia y lo que nos mueve como grupo investigador.</p>
+      </div>
+      <div class="row align-items-start g-4 mb-5">
+        <div class="col-lg-6" data-aos="fade-right">
+          <span class="tag-seccion">Historia</span>
+          <h3 style="color:#fff;font-size:1.5rem;margin-bottom:0.8rem;">Cómo empezamos</h3>
+          <div class="linea"></div>
+          <p style="color:var(--gris);line-height:1.8;font-size:0.9rem;">SemTech arrancó en 2022 como una idea de unos pocos estudiantes que querían ir más allá de lo que se veía en clase. Al principio éramos solo cuatro personas reuniéndonos en la sala de cómputo sin saber bien para dónde íbamos. Con el tiempo y el apoyo de algunos profesores, fuimos tomando forma y participando en eventos regionales.</p>
+          <p style="color:var(--gris);line-height:1.8;font-size:0.9rem;margin-top:1rem;">Hoy somos un semillero reconocido dentro de la facultad, con proyectos activos y varias publicaciones encima. Seguimos siendo ese mismo grupo curioso de siempre, solo que un poco más organizados.</p>
+        </div>
+        <div class="col-lg-6">
+          <div class="row g-3">
+            <div class="col-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="tarjeta-base">
+                <div class="icono-t"><i class="fas fa-bullseye"></i></div>
+                <h5>Misión</h5>
+                <p>Promover la investigación entre estudiantes de sistemas, conectando el conocimiento académico con problemas reales.</p>
+              </div>
+            </div>
+            <div class="col-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="tarjeta-base">
+                <div class="icono-t"><i class="fas fa-binoculars"></i></div>
+                <h5>Visión</h5>
+                <p>Ser en 2027 un referente regional en investigación estudiantil con publicaciones y proyectos de impacto.</p>
+              </div>
+            </div>
+            <div class="col-12" data-aos="fade-up" data-aos-delay="300">
+              <div class="tarjeta-base">
+                <div class="icono-t"><i class="fas fa-list-check"></i></div>
+                <h5>Objetivos</h5>
+                <p>Desarrollar habilidades investigativas · Publicar resultados · Vincular academia con el sector productivo · Participar en convocatorias nacionales.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-aos="fade-up">
+        <h5 class="text-center mb-3" style="color:#fff;">Líneas de investigación</h5>
+        <div class="text-center">
+          <span class="tag-linea"><i class="fas fa-brain me-1"></i>Inteligencia Artificial</span>
+          <span class="tag-linea"><i class="fas fa-shield-halved me-1"></i>Ciberseguridad</span>
+          <span class="tag-linea"><i class="fas fa-cloud me-1"></i>Cloud Computing</span>
+          <span class="tag-linea"><i class="fas fa-database me-1"></i>Big Data</span>
+          <span class="tag-linea"><i class="fas fa-microchip me-1"></i>IoT</span>
+          <span class="tag-linea"><i class="fas fa-code me-1"></i>Desarrollo de Software</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- eventos proximos y pasados -->
+<div id="pagina-eventos" class="pagina">
+  <section>
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="tag-seccion">Agenda</span>
+        <h2 class="titulo-seccion">Eventos</h2>
+        <div class="linea centro"></div>
+        <p class="bajada mx-auto">Lo que viene y lo que ya hicimos.</p>
+      </div>
+      <h6 class="mb-3" style="color:var(--dorado);" data-aos="fade-right"><i class="fas fa-calendar me-2"></i>Próximos</h6>
+      <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-evento">
+            <div class="evento-cab">
+              <div class="fecha-box"><div class="dia">20</div><div class="mes">Abr</div></div>
+              <div><span class="badge-proximo">Próximo</span><h6 class="text-white mb-0 mt-1">Taller de Python para datos</h6></div>
+            </div>
+            <div class="cuerpo">
+              <p>Sesión práctica para aprender a usar pandas y matplotlib con datos reales. Abierto a todos los semestres.</p>
+              <div class="meta-evento">
+                <span><i class="fas fa-location-dot"></i>Lab de Cómputo 2</span>
+                <span><i class="fas fa-clock"></i>9 AM – 12 M</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-evento">
+            <div class="evento-cab">
+              <div class="fecha-box"><div class="dia">08</div><div class="mes">May</div></div>
+              <div><span class="badge-proximo">Próximo</span><h6 class="text-white mb-0 mt-1">Presentación de proyectos 2026-I</h6></div>
+            </div>
+            <div class="cuerpo">
+              <p>Cada equipo presenta el avance de sus proyectos al comité de evaluación y a la comunidad académica.</p>
+              <div class="meta-evento">
+                <span><i class="fas fa-location-dot"></i>Auditorio B</span>
+                <span><i class="fas fa-clock"></i>2 PM – 5 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-evento">
+            <div class="evento-cab">
+              <div class="fecha-box"><div class="dia">24</div><div class="mes">May</div></div>
+              <div><span class="badge-proximo">Próximo</span><h6 class="text-white mb-0 mt-1">Hackathon local 2026</h6></div>
+            </div>
+            <div class="cuerpo">
+              <p>Competencia de 12 horas para resolver un reto tecnológico en equipo. Premios para los tres primeros lugares.</p>
+              <div class="meta-evento">
+                <span><i class="fas fa-location-dot"></i>Bloque Ingeniería</span>
+                <span><i class="fas fa-clock"></i>Todo el día</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h6 class="mb-3" style="color:var(--gris);" data-aos="fade-right"><i class="fas fa-clock-rotate-left me-2"></i>Pasados</h6>
+      <div class="row g-3">
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-evento">
+            <div class="evento-cab">
+              <div class="fecha-box" style="background:var(--gris);"><div class="dia">15</div><div class="mes">Feb</div></div>
+              <div><span class="badge-pasado">Pasado</span><h6 class="text-white mb-0 mt-1">Charla: Ciberseguridad en el día a día</h6></div>
+            </div>
+            <div class="cuerpo">
+              <p>Buenas prácticas de seguridad digital para estudiantes y docentes. Más de 60 asistentes.</p>
+              <div class="meta-evento"><span><i class="fas fa-location-dot"></i>Sala de conferencias</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-evento">
+            <div class="evento-cab">
+              <div class="fecha-box" style="background:var(--gris);"><div class="dia">30</div><div class="mes">Ene</div></div>
+              <div><span class="badge-pasado">Pasado</span><h6 class="text-white mb-0 mt-1">REDCOLSI Regional 2025</h6></div>
+            </div>
+            <div class="cuerpo">
+              <p>Participamos con dos ponencias y obtuvimos mención de honor en la categoría de innovación tecnológica.</p>
+              <div class="meta-evento"><span><i class="fas fa-location-dot"></i>Neiva, Huila</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- equipos e integrantes -->
+<div id="pagina-equipos" class="pagina">
+  <section>
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="tag-seccion">La gente</span>
+        <h2 class="titulo-seccion">Equipos de Trabajo</h2>
+        <div class="linea centro"></div>
+        <p class="bajada mx-auto">Los grupos que conforman el semillero y las personas detrás de cada proyecto.</p>
+      </div>
+      <div class="bloque-equipo" data-aos="fade-up">
+        <h4><i class="fas fa-robot me-2"></i>Equipo IA y Datos</h4>
+        <p class="desc-equipo">Se encarga de los proyectos de inteligencia artificial, análisis de datos y machine learning aplicado a problemas locales.</p>
+        <div class="row g-3">
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><img src="image/persona1.jpg" alt="Kevin Cardozo" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div><div class="nomb">Kevin Cardozo</div><div class="rol">Integrante</div></div></div>
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><img src="image/persona2.avif" alt="Sara Medina" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div><div class="nomb">Sara Medina</div><div class="rol">Líder</div></div></div>
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><img src="image/persona3.webp" alt="Luis Ortega" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div><div class="nomb">Luis Ortega</div><div class="rol">Auxiliar</div></div></div>
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><img src="image/persona4.avif" alt="Paola Ruiz" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div><div class="nomb">Paola Ruiz</div><div class="rol">Investigadora</div></div></div>
+        </div>
+      </div>
+      <div class="bloque-equipo" data-aos="fade-up" data-aos-delay="100">
+        <h4><i class="fas fa-shield-halved me-2"></i>Equipo Seguridad</h4>
+        <p class="desc-equipo">Trabaja en ciberseguridad, análisis de vulnerabilidades y concientización sobre seguridad digital en la institución.</p>
+        <div class="row g-3">
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><img src="image/persona5.avif" alt="Camilo Torres" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div><div class="nomb">Camilo Torres</div><div class="rol">Líder</div></div></div>
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><img src="image/persona6.jpg" alt="Daniela Prado" style="width:100%;height:100%;object-fit:cover;border-radius:50%;"></div><div class="nomb">Daniela Prado</div><div class="rol">Investigadora</div></div></div>
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><i class="fas fa-user"></i></div><div class="nomb">Andrés Cano</div><div class="rol">Auxiliar</div></div></div>
+        </div>
+      </div>
+      <div class="bloque-equipo" data-aos="fade-up" data-aos-delay="200">
+        <h4><i class="fas fa-cloud me-2"></i>Equipo Cloud e IoT</h4>
+        <p class="desc-equipo">Desarrolla soluciones en la nube y dispositivos conectados, enfocados en el sector agropecuario y ambiental de la región.</p>
+        <div class="row g-3">
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><i class="fas fa-user"></i></div><div class="nomb">Yesenia Mora</div><div class="rol">Líder</div></div></div>
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><i class="fas fa-user"></i></div><div class="nomb">Nicolás Falla</div><div class="rol">Investigador</div></div></div>
+          <div class="col-6 col-md-3 col-lg-2"><div class="integrante"><div class="avatar"><i class="fas fa-user"></i></div><div class="nomb">Prof. Ramos</div><div class="rol">Tutor</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- resultados de investigacion -->
+<div id="pagina-resultados" class="pagina">
+  <section>
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="tag-seccion">Lo que hemos logrado</span>
+        <h2 class="titulo-seccion">Resultados</h2>
+        <div class="linea centro"></div>
+        <p class="bajada mx-auto">Proyectos terminados, en curso y reconocimientos del semillero.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-resultado">
+            <h5>Modelo predictivo de deserción estudiantil</h5>
+            <p>Usamos regresión logística y árboles de decisión para identificar estudiantes en riesgo dentro del programa. Precisión del 84%.</p>
+            <div class="meta-r"><i class="fas fa-circle-check me-1"></i>Terminado · 2025 · Equipo IA</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-resultado">
+            <h5>Red de sensores para monitoreo ambiental</h5>
+            <p>Instalamos sensores de temperatura, humedad y calidad del aire en el campus con visualización en tiempo real vía web.</p>
+            <div class="meta-r"><i class="fas fa-circle-check me-1"></i>Terminado · 2024 · Equipo IoT</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-resultado">
+            <h5>Auditoría de seguridad a la red institucional</h5>
+            <p>Evaluamos la infraestructura de red de la universidad y entregamos un informe con vulnerabilidades encontradas y recomendaciones.</p>
+            <div class="meta-r"><i class="fas fa-circle-check me-1"></i>Terminado · 2024 · Equipo Seguridad</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-resultado">
+            <h5>Chatbot de orientación para estudiantes nuevos</h5>
+            <p>Asistente virtual que responde preguntas frecuentes sobre matrícula, horarios y procesos académicos usando NLP básico.</p>
+            <div class="meta-r"><i class="fas fa-spinner me-1"></i>En curso · 2026 · Equipo IA</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-resultado">
+            <h5>App de apoyo a agricultores del Caquetá</h5>
+            <p>Aplicación móvil que combina sensores IoT con predicciones climáticas para optimizar el riego en cultivos locales.</p>
+            <div class="meta-r"><i class="fas fa-spinner me-1"></i>En curso · 2026 · Equipo IoT</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="card-resultado">
+            <h5>Mención de honor REDCOLSI 2025</h5>
+            <p>Reconocimiento regional por el proyecto de monitoreo ambiental, seleccionado entre las mejores propuestas del nodo sur.</p>
+            <div class="meta-r"><i class="fas fa-trophy me-1"></i>Premio · 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- productos academicos: libros, articulos, ponencias -->
+<div id="pagina-productos" class="pagina">
+  <section>
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="tag-seccion">Publicaciones</span>
+        <h2 class="titulo-seccion">Productos Académicos</h2>
+        <div class="linea centro"></div>
+        <p class="bajada mx-auto">Lo que hemos publicado: libros, artículos y ponencias.</p>
+      </div>
+      <h6 class="mb-3" style="color:var(--dorado);" data-aos="fade-right"><i class="fas fa-book me-2"></i>Libros</h6>
+      <div class="row g-4 mb-5">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-producto">
+            <div class="tipo-prod"><i class="fas fa-book me-1"></i>Libro PDF</div>
+            <h5>ML Aplicado con Python: guía práctica</h5>
+            <div class="autores">Medina, S. · Cardozo, K. · Ortega, L.</div>
+            <div class="anio">2025</div>
+            <a href="#" class="btn-borde" style="font-size:0.8rem;padding:0.4rem 0.9rem;"><i class="fas fa-download me-1"></i>Descargar</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-producto">
+            <div class="tipo-prod"><i class="fas fa-book me-1"></i>Libro PDF</div>
+            <h5>IoT y sostenibilidad en la Amazonia colombiana</h5>
+            <div class="autores">Mora, Y. · Falla, N. · Ramos, J.</div>
+            <div class="anio">2024</div>
+            <a href="#" class="btn-borde" style="font-size:0.8rem;padding:0.4rem 0.9rem;"><i class="fas fa-download me-1"></i>Descargar</a>
+          </div>
+        </div>
+      </div>
+      <h6 class="mb-3" style="color:var(--dorado);" data-aos="fade-right"><i class="fas fa-newspaper me-2"></i>Artículos</h6>
+      <div class="row g-4 mb-5">
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-producto">
+            <div class="tipo-prod"><i class="fas fa-file-lines me-1"></i>Artículo · Revista indexada</div>
+            <h5>Predicción de deserción con redes neuronales en universidades públicas</h5>
+            <div class="autores">Medina, S. · Cardozo, K.</div>
+            <div class="anio">2025 · Rev. Colombiana de Computación</div>
+            <a href="#" class="btn-borde" style="font-size:0.8rem;padding:0.4rem 0.9rem;"><i class="fas fa-arrow-up-right-from-square me-1"></i>Ver</a>
+          </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-producto">
+            <div class="tipo-prod"><i class="fas fa-file-lines me-1"></i>Artículo · Conferencia</div>
+            <h5>Vulnerabilidades frecuentes en redes universitarias de Colombia</h5>
+            <div class="autores">Torres, C. · Prado, D.</div>
+            <div class="anio">2024 · IEEE COMPSAC</div>
+            <a href="#" class="btn-borde" style="font-size:0.8rem;padding:0.4rem 0.9rem;"><i class="fas fa-arrow-up-right-from-square me-1"></i>Ver</a>
+          </div>
+        </div>
+      </div>
+      <h6 class="mb-3" style="color:var(--dorado);" data-aos="fade-right"><i class="fas fa-chalkboard-user me-2"></i>Ponencias e informes</h6>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="card-producto">
+            <div class="tipo-prod"><i class="fas fa-file-powerpoint me-1"></i>Ponencia</div>
+            <h5>Monitoreo ambiental con IoT en campus universitario</h5>
+            <div class="autores">Mora, Y. · Falla, N.</div>
+            <div class="anio">2025 · REDCOLSI Regional</div>
+            <a href="#" class="btn-borde" style="font-size:0.8rem;padding:0.4rem 0.9rem;"><i class="fas fa-download me-1"></i>Descargar</a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-producto">
+            <div class="tipo-prod"><i class="fas fa-file-pdf me-1"></i>Informe técnico</div>
+            <h5>Informe de auditoría de seguridad 2024</h5>
+            <div class="autores">Torres, C. · Prado, D. · Cano, A.</div>
+            <div class="anio">2024 · Informe interno</div>
+            <a href="#" class="btn-borde" style="font-size:0.8rem;padding:0.4rem 0.9rem;"><i class="fas fa-download me-1"></i>Descargar</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- galeria de fotos con modal -->
+<div id="pagina-galeria" class="pagina">
+  <section>
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="tag-seccion">Fotos</span>
+        <h2 class="titulo-seccion">Galería</h2>
+        <div class="linea centro"></div>
+        <p class="bajada mx-auto">Momentos del semillero en eventos, talleres y actividades.</p>
+      </div>
+      <div class="grilla-galeria" data-aos="fade-up">
+        <div class="foto-item" onclick="abrirModal('Taller de Python · Abril 2025', 'image/foto1.jpg')">
+          <img src="image/foto1.jpg" alt="Taller Python" style="width:100%;height:100%;object-fit:cover;">
+          <div class="foto-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="foto-item" onclick="abrirModal('Hackathon SemTech 2025', 'image/foto2.jpg')">
+          <img src="image/foto2.jpg" alt="Hackathon 2025" style="width:100%;height:100%;object-fit:cover;">
+          <div class="foto-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="foto-item" onclick="abrirModal('REDCOLSI · Neiva 2025', 'image/foto3.jpg')">
+          <img src="image/foto3.jpg" alt="REDCOLSI" style="width:100%;height:100%;object-fit:cover;">
+          <div class="foto-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="foto-item" onclick="abrirModal('Premio mención de honor', 'image/foto4.jpg')">
+          <img src="image/foto4.jpg" alt="Premio 2025" style="width:100%;height:100%;object-fit:cover;">
+          <div class="foto-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="foto-item" onclick="abrirModal('Instalación de sensores IoT', 'image/foto5.jpg')">
+          <img src="image/foto5.jpg" alt="Sensores IoT" style="width:100%;height:100%;object-fit:cover;">
+          <div class="foto-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="foto-item" onclick="abrirModal('Reunión semanal del equipo', 'image/foto6.jpg')">
+          <img src="image/foto6.jpg" alt="Reunión equipo" style="width:100%;height:100%;object-fit:cover;">
+          <div class="foto-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="foto-item" onclick="abrirModal('Presentación ante el comité', 'image/foto7.jpg')">
+          <img src="image/foto7.jpg" alt="Presentación" style="width:100%;height:100%;object-fit:cover;">
+          <div class="foto-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+        <div class="foto-item" onclick="abrirModal('Visita a empresa tecnológica', 'image/foto8.jpg')">
+          <img src="image/foto8.jpg" alt="Visita empresa" style="width:100%;height:100%;object-fit:cover;">
+          <div class="foto-overlay"><i class="fas fa-expand"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<div class="modal fade" id="modalFoto" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content" style="background:rgba(8,16,33,0.97);border:1px solid rgba(201,151,42,0.2);">
+      <div class="modal-header" style="border-bottom:1px solid rgba(201,151,42,0.1);">
+        <h6 class="modal-title text-white">Galería SemTech</h6>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body text-center p-3">
+        <div id="modalImgCont" style="min-height:280px;background:linear-gradient(135deg,#122050,#1a3566);border-radius:8px;display:flex;align-items:center;justify-content:center;">
+          <i class="fas fa-image" style="font-size:3.5rem;color:rgba(201,151,42,0.35);"></i>
+        </div>
+        <p id="pieFoto" style="color:var(--gris);font-size:0.88rem;padding:0.6rem 0 0;"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- contacto y footer -->
+<div id="pagina-contacto" class="pagina">
+  <section>
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <span class="tag-seccion">Hablemos</span>
+        <h2 class="titulo-seccion">Contacto</h2>
+        <div class="linea centro"></div>
+        <p class="bajada mx-auto">Si quieres saber más o unirte al semillero, escríbenos.</p>
+      </div>
+      <div class="row g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="info-contacto">
+            <div class="icono-contacto"><i class="fas fa-envelope"></i></div>
+            <div><h6>Correo</h6><p>semtech.sistemas@universidad.edu.co</p></div>
+          </div>
+          <div class="info-contacto">
+            <div class="icono-contacto"><i class="fas fa-location-dot"></i></div>
+            <div><h6>Dónde estamos</h6><p>Bloque B, Oficina 204 · Facultad de Ingeniería<br>Florencia, Caquetá</p></div>
+          </div>
+          <div class="info-contacto">
+            <div class="icono-contacto"><i class="fas fa-clock"></i></div>
+            <div><h6>Atención</h6><p>Lunes a viernes · 8 AM – 5 PM</p></div>
+          </div>
+          <div class="mt-2">
+            <p style="color:var(--gris);font-size:0.82rem;margin-bottom:0.7rem;">Redes sociales</p>
+            <a href="#" class="red-social"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="red-social"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="red-social"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="red-social"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="mb-3">
+            <label class="etiqueta-campo" for="fNombre">Nombre</label>
+            <input class="campo" type="text" id="fNombre" placeholder="Tu nombre completo" />
+          </div>
+          <div class="mb-3">
+            <label class="etiqueta-campo" for="fCorreo">Correo</label>
+            <input class="campo" type="email" id="fCorreo" placeholder="tucorreo@ejemplo.com" />
+          </div>
+          <div class="mb-3">
+            <label class="etiqueta-campo" for="fAsunto">Asunto</label>
+            <input class="campo" type="text" id="fAsunto" placeholder="De qué se trata?" />
+          </div>
+          <div class="mb-4">
+            <label class="etiqueta-campo" for="fMensaje">Mensaje</label>
+            <textarea class="campo" id="fMensaje" placeholder="Escribe tu mensaje..."></textarea>
+          </div>
+          <button class="btn-principal w-100" onclick="enviar()">
+            <i class="fas fa-paper-plane me-2"></i>Enviar mensaje
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container">
+      <p class="mb-1"><span>SemTech</span> — Semillero de Investigación · Ingeniería de Sistemas</p>
+      <p>Hecho con HTML5, CSS3, Bootstrap y AOS · 2026</p>
+    </div>
+  </footer>
+</div>
+
+<div id="aviso"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  // inicializar animaciones
+  AOS.init({ duration: 650, easing: 'ease-out', once: false, offset: 40 });
+
+  // esta funcion muestra la seccion que se selecciona en el nav
+  function mostrarPagina(id) {
+    // ocultar todas
+    var paginas = document.querySelectorAll('.pagina');
+    paginas.forEach(function(p) {
+      p.classList.remove('activa');
+    });
+
+    // quitar clase activo de todos los links
+    document.querySelectorAll('.nav-link').forEach(function(n) {
+      n.classList.remove('activo');
+    });
+
+    var pagina = document.getElementById('pagina-' + id);
+    if (pagina) {
+      pagina.classList.add('activa');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      AOS.refresh(); // refrescar para que aparezcan las animaciones
+    }
+
+    // marcar el nav activo
+    var navActivo = document.getElementById('nav-' + id);
+    if (navActivo) navActivo.classList.add('activo');
+
+    // cerrar menu en mobile
+    var menu = document.getElementById('menuNav');
+    if (menu.classList.contains('show')) {
+      bootstrap.Collapse.getInstance(menu).hide();
+    }
+
+    console.log('pagina activa:', id);
+  }
+
+  // abrir modal con la foto seleccionada
+  function abrirModal(pie, src) {
+    document.getElementById('pieFoto').textContent = pie;
+    var cont = document.getElementById('modalImgCont');
+    if (src) {
+      cont.innerHTML = '<img src="' + src + '" alt="' + pie + '" style="max-width:100%;max-height:420px;border-radius:8px;object-fit:contain;">';
+    } else {
+      cont.innerHTML = '<i class="fas fa-image" style="font-size:3.5rem;color:rgba(201,151,42,0.35);"></i>';
+    }
+    new bootstrap.Modal(document.getElementById('modalFoto')).show();
+  }
+
+  // validar y enviar formulario de contacto
+  function enviar() {
+    var nombre  = document.getElementById('fNombre').value.trim();
+    var correo  = document.getElementById('fCorreo').value.trim();
+    var mensaje = document.getElementById('fMensaje').value.trim();
+
+    // validar que no esten vacios
+    if (!nombre || !correo || !mensaje) {
+      mostrarAviso('Completa los campos obligatorios.', false);
+      return;
+    }
+
+    // validar formato correo basico
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) {
+      mostrarAviso('El correo no es valido.', false);
+      return;
+    }
+
+    // limpiar campos
+    document.getElementById('fNombre').value  = '';
+    document.getElementById('fCorreo').value  = '';
+    document.getElementById('fAsunto').value  = '';
+    document.getElementById('fMensaje').value = '';
+
+    mostrarAviso('Mensaje enviado. Te respondemos pronto.', true);
+  }
+
+  function mostrarAviso(msg, ok) {
+    var aviso = document.getElementById('aviso');
+    var color = ok ? '#5cb85c' : '#e8a94b';
+    var icono = ok ? 'fas fa-circle-check' : 'fas fa-triangle-exclamation';
+    aviso.style.cssText = 'display:block;position:fixed;bottom:1.5rem;right:1.5rem;z-index:9999;background:#101c36;border:1px solid #c9972a;border-radius:8px;padding:0.9rem 1.2rem;color:#eee9df;font-size:0.87rem;max-width:280px;font-family:Space Grotesk,sans-serif;';
+    aviso.innerHTML = '<i class="' + icono + ' me-2" style="color:' + color + ';"></i>' + msg;
+    // ocultar despues de 3.5 segundos
+    setTimeout(function() { aviso.style.display = 'none'; }, 3500);
+  }
+</script>
+</body>
+</html>

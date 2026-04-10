@@ -1,0 +1,154 @@
+/* Kevin Cardozo */
+:root {
+  --azul: #0e1f3d;
+  --azul2: #162f5c;
+  --dorado: #c9972a;
+  --dorado2: #e8b84b;
+  --claro: #eee9df;
+  --gris: #7a8099;
+  --tarjeta: #101c36;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  background: var(--azul);
+  color: var(--claro);
+  overflow-x: hidden;
+  font-size: 15px;
+}
+
+/* titulos usan lora */
+h1, h2, h3, h4 {
+  font-family: 'Lora', serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* scrollbar personalizado */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--azul); }
+::-webkit-scrollbar-thumb {
+  background: var(--dorado);
+  border-radius: 4px;
+}
+
+.btn-principal {
+  background: var(--dorado);
+  color: var(--azul);
+  font-weight: 700;
+  padding: 0.7rem 1.8rem;
+  border-radius: 5px;
+  border: none;
+  font-size: 0.88rem;
+  display: inline-block;
+  transition: background 0.25s, transform 0.25s;
+  cursor: pointer;
+}
+
+.btn-principal:hover {
+  background: var(--dorado2);
+  transform: translateY(-2px);
+  color: var(--azul);
+}
+
+.btn-borde {
+  border: 1.5px solid var(--dorado);
+  color: var(--dorado);
+  padding: 0.68rem 1.6rem;
+  border-radius: 5px;
+  background: transparent;
+  font-size: 0.88rem;
+  font-weight: 600;
+  display: inline-block;
+  transition: all 0.25s;
+  cursor: pointer;
+}
+.btn-borde:hover {
+  background: var(--dorado);
+  color: var(--azul);
+}
+
+/* mostrar/ocultar secciones */
+.pagina {
+  display: none;
+  min-height: 100vh;
+  padding-top: 72px;
+  animation: entrarPagina 0.4s ease-out;
+}
+.pagina.activa { display: block; }
+
+@keyframes entrarPagina {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+section { padding: 70px 0; }
+
+.tag-seccion {
+  color: var(--dorado);
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.4rem;
+}
+.tag-seccion::before { content: '— '; }
+
+.titulo-seccion {
+  font-size: 1.8rem;
+  color: #fff;
+  margin-bottom: 0.4rem;
+}
+
+.linea {
+  width: 44px;
+  height: 3px;
+  background: var(--dorado);
+  margin: 1rem 0 2rem;
+}
+.linea.centro {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.bajada {
+  color: var(--gris);
+  line-height: 1.7;
+  font-size: 0.9rem;
+  max-width: 540px;
+}
+
+/* tarjeta generica */
+.tarjeta-base {
+  background: var(--tarjeta);
+  border: 1px solid rgba(201,151,42,0.1);
+  border-radius: 10px;
+  padding: 1.6rem;
+  height: 100%;
+  transition: transform 0.3s;
+}
+.tarjeta-base:hover { transform: translateY(-5px); }
+
+.icono-t {
+  font-size: 1.8rem;
+  color: var(--dorado);
+  margin-bottom: 0.8rem;
+}
+.tarjeta-base h5 { color: #fff; margin-bottom: 0.5rem; font-size: 1rem; }
+.tarjeta-base p  { color: var(--gris); font-size: 0.87rem; line-height: 1.65; }
+
+@media (min-width: 768px) {
+  section { padding: 90px 0; }
+  .titulo-seccion { font-size: 2.2rem; }
+}

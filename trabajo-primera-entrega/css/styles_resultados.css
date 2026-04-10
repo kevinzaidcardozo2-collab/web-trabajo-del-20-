@@ -1,0 +1,36 @@
+/* Kevin Cardozo */
+#pagina-resultados {
+  background: var(--azul);
+}
+
+.card-resultado {
+  background: var(--tarjeta);
+  border: 1px solid rgba(201, 151, 42, 0.1);
+  border-left: 3px solid var(--dorado);
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-resultado:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+.card-resultado h5 {
+  color: #fff;
+  margin-bottom: 0.4rem;
+  font-size: 0.98rem;
+}
+
+.card-resultado p {
+  color: var(--gris);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.card-resultado .meta-r {
+  margin-top: 0.7rem;
+  font-size: 0.78rem;
+  color: rgba(201, 151, 42, 0.65);
+}

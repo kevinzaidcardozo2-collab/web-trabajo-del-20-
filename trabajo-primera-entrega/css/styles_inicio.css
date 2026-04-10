@@ -1,0 +1,141 @@
+/* Kevin Cardozo */
+#pagina-inicio {
+  background: linear-gradient(160deg, #0e1f3d 0%, #0b1830 55%, #080f20 100%);
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.circulo-deco {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 151, 42, 0.07);
+  pointer-events: none;
+}
+
+.c1 {
+  width: 320px;
+  height: 320px;
+  top: -80px;
+  right: -80px;
+}
+
+.c2 {
+  width: 180px;
+  height: 180px;
+  bottom: -50px;
+  left: -50px;
+}
+
+.etiqueta-top {
+  display: inline-block;
+  background: rgba(201, 151, 42, 0.1);
+  color: var(--dorado);
+  border: 1px solid rgba(201, 151, 42, 0.25);
+  padding: 0.3rem 1rem;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+
+.titulo-hero {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #fff;
+  margin-bottom: 0.8rem;
+}
+
+.titulo-hero span {
+  background: linear-gradient(90deg, #fff, var(--dorado2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.lema {
+  font-style: italic;
+  color: rgba(238, 233, 223, 0.55);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.parrafo-hero {
+  color: var(--gris);
+  line-height: 1.75;
+  margin-bottom: 2rem;
+  font-size: 0.9rem;
+}
+
+.estadisticas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.stat .num {
+  font-size: 1.7rem;
+  font-family: 'Lora', serif;
+  color: var(--dorado);
+  font-weight: 700;
+}
+
+.stat .etq {
+  font-size: 0.72rem;
+  color: var(--gris);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.orbe-hero {
+  position: relative;
+  width: 280px;
+  height: 280px;
+}
+
+.orbe-anillo {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(201, 151, 42, 0.12);
+  border-radius: 50%;
+  animation: girar 25s linear infinite;
+}
+
+.orbe-centro {
+  position: absolute;
+  inset: 40px;
+  background: linear-gradient(135deg, #122050, #1a3566);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(201, 151, 42, 0.18);
+}
+
+.orbe-centro i {
+  font-size: 3.2rem;
+  color: var(--dorado);
+}
+
+@keyframes girar {
+  to { transform: rotate(360deg); }
+}
+
+/* Kevin Cardozo */
+@media (min-width: 576px) {
+  .titulo-hero { font-size: 3rem; }
+}
+
+@media (min-width: 768px) {
+  .titulo-hero { font-size: 3.6rem; }
+}
+
+@media (min-width: 992px) {
+  .titulo-hero { font-size: 4.2rem; }
+}

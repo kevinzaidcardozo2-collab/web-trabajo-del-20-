@@ -1,0 +1,94 @@
+/* Kevin Cardozo */
+#pagina-eventos {
+  background: var(--azul);
+}
+
+.card-evento {
+  background: var(--tarjeta);
+  border: 1px solid rgba(201, 151, 42, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card-evento:hover {
+  transform: translateY(-5px);
+}
+
+.evento-cab {
+  background: linear-gradient(135deg, #122050, #1a336e);
+  padding: 1rem 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.fecha-box {
+  background: var(--dorado);
+  color: var(--azul);
+  border-radius: 6px;
+  padding: 0.35rem 0.65rem;
+  text-align: center;
+  min-width: 48px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.fecha-box .dia {
+  font-size: 1.3rem;
+  line-height: 1;
+  font-family: 'Lora', serif;
+}
+
+.fecha-box .mes {
+  font-size: 0.62rem;
+  text-transform: uppercase;
+}
+
+.card-evento .cuerpo {
+  padding: 1.1rem 1.3rem;
+}
+
+.card-evento .cuerpo h6 {
+  color: #fff;
+  margin-bottom: 0.35rem;
+}
+
+.card-evento .cuerpo p {
+  color: var(--gris);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.meta-evento {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 0.7rem;
+}
+
+.meta-evento span {
+  font-size: 0.78rem;
+  color: rgba(238, 233, 223, 0.45);
+}
+
+.meta-evento i {
+  color: var(--dorado);
+  margin-right: 0.25rem;
+}
+
+.badge-proximo {
+  background: rgba(201, 151, 42, 0.13);
+  color: var(--dorado);
+  font-size: 0.7rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 99px;
+}
+
+.badge-pasado {
+  background: rgba(90, 90, 110, 0.2);
+  color: var(--gris);
+  font-size: 0.7rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 99px;
+}
